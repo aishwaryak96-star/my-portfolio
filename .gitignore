@@ -1,0 +1,41 @@
+# ─── Credentials & environment ───────────────────────────────────────────────
+# Never commit real keys or secrets
+.env
+.env.local
+.env.*.local
+
+# Live Supabase config — copy config.example.js → config.js and fill in values
+config.js
+
+# ─── OS files ─────────────────────────────────────────────────────────────────
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# ─── Editor & IDE ─────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.suo
+*.user
+*.swp
+*.swo
+*~
+
+# ─── Dependencies (if npm is ever added) ──────────────────────────────────────
+node_modules/
+package-lock.json
+yarn.lock
+
+# ─── Build output (if a build step is ever added) ─────────────────────────────
+dist/
+build/
+out/
+
+# ─── Logs ─────────────────────────────────────────────────────────────────────
+*.log
+npm-debug.log*

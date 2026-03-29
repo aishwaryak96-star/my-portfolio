@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aishwarya Kudtarkar</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,300&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="portfolio-hidden">
+
+  <!-- ─── Full-Screen Email Gate ────────────────────────────────────────── -->
+  <div class="pg-gate" id="pageGate" role="dialog" aria-modal="true" aria-label="Enter your email to view the portfolio">
+    <div class="pg-inner">
+
+      <div class="pg-photo-wrap">
+        <img src="image.jpeg" alt="Aishwarya Kudtarkar" class="pg-photo" />
+      </div>
+
+      <h1 class="pg-name">Aishwarya Kudtarkar</h1>
+      <p class="pg-tagline">Turning complex data into strategies that drive real product impact.</p>
+
+      <form class="pg-form" id="pgForm" novalidate>
+        <div class="pg-field">
+          <input
+            type="email"
+            id="pgEmail"
+            class="pg-input"
+            placeholder="Enter your email address"
+            autocomplete="email"
+            required
+          />
+          <p class="pg-error" id="pgError" hidden>Please enter a valid email.</p>
+        </div>
+        <button type="submit" class="pg-btn" id="pgSubmit">
+          <span id="pgBtnLabel">View My Portfolio</span>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M5 12h14M12 5l7 7-7 7"/>
+          </svg>
+        </button>
+      </form>
+
+      <p class="pg-note">Your email is safe. No spam, ever.</p>
+
+    </div>
+  </div>
+
+  <!-- ─── Portfolio Content ─────────────────────────────────────────────── -->
+  <main class="container">
+    <div class="card">
+
+      <div class="photo-col">
+        <div class="photo-wrapper">
+          <img src="image.jpeg" alt="Aishwarya Kudtarkar" class="photo" />
+        </div>
+      </div>
+
+      <div class="text-col">
+        <p class="eyebrow">Hello, I'm</p>
+        <h1 class="name">Aishwarya<br />Kudtarkar</h1>
+        <p class="tagline">Solving real problems through data, strategy, and product thinking.</p>
+        <div class="divider"></div>
+        <p class="intro">
+          I'm a product strategist and analyst with a strong focus on insights,
+          root cause analysis, and problem-solving in the healthcare tech space.
+          I specialize in translating complex data into actionable strategies
+          that drive product and business impact.
+        </p>
+        <div class="btn-group">
+          <a href="https://www.linkedin.com/in/aishwarya-kudtarkar-465115154/" target="_blank" rel="noopener noreferrer" class="btn btn-linkedin">View my LinkedIn Profile</a>
+          <a href="#" class="btn btn-resume">View my Resume</a>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- ─── Contact Section ─────────────────────────────────────────────── -->
+  <section class="contact-section" id="contact">
+    <div class="contact-container">
+
+      <p class="eyebrow">Get in Touch</p>
+      <h2 class="section-title">Let's connect</h2>
+      <p class="section-subtitle">Whether it's an opportunity, a collaboration, or just a hello — I'd love to hear from you.</p>
+
+      <div class="contact-cards">
+
+        <a href="mailto:aishwarya.kudtarkar96@gmail.com" class="contact-card">
+          <div class="contact-icon contact-icon--email">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="2" y="4" width="20" height="16" rx="3"/>
+              <path d="m2 7 10 7 10-7"/>
+            </svg>
+          </div>
+          <div class="contact-info">
+            <span class="contact-label">Email</span>
+            <span class="contact-value">aishwarya.kudtarkar96@gmail.com</span>
+          </div>
+          <div class="contact-arrow" aria-hidden="true">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M7 17 17 7M7 7h10v10"/>
+            </svg>
+          </div>
+        </a>
+
+        <a href="https://www.linkedin.com/in/aishwarya-kudtarkar-465115154/" target="_blank" rel="noopener noreferrer" class="contact-card">
+          <div class="contact-icon contact-icon--linkedin">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
+              <rect x="2" y="9" width="4" height="12"/>
+              <circle cx="4" cy="4" r="2"/>
+            </svg>
+          </div>
+          <div class="contact-info">
+            <span class="contact-label">LinkedIn</span>
+            <span class="contact-value">aishwarya-kudtarkar</span>
+          </div>
+          <div class="contact-arrow" aria-hidden="true">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M7 17 17 7M7 7h10v10"/>
+            </svg>
+          </div>
+        </a>
+
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>Made with care &nbsp;&middot;&nbsp; Aishwarya Kudtarkar &copy; <span id="year"></span></p>
+  </footer>
+
+  <script src="config.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="script.js"></script>
+
+</body>
+</html>
