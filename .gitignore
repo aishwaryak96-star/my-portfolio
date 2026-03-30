@@ -4,8 +4,7 @@
 .env.local
 .env.*.local
 
-# Live Supabase config — copy config.example.js → config.js and fill in values
-config.js
+
 
 # ─── OS files ─────────────────────────────────────────────────────────────────
 .DS_Store
